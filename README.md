@@ -2,6 +2,8 @@ Hi there! 🔍 [hchiam.com](https://hchiam.com)
 
 What I'm learning/practicing: <https://github.com/hchiam/learning>
 
+Experienced what it's like to learn and think both before and after the rise of transformer-based LLMs; [first GitHub commit Mar 28th 2016](https://github.com/hchiam/hello-world/commit/012dd758edaa63c01fe2f7ca1b727e2c9bd180de).
+
 Here's some GitHub stats: [resume.github.io/?hchiam](https://resume.github.io/?hchiam) (contribution counts are only for the past year or so)
 
 Some fun explorations: <!-- Fun stuff but also stuff I tend to refer to often. -->
